@@ -5,7 +5,7 @@ export type ReportDefinition = {
   endpoint: string;
 };
 
-const API_BASE = "http://192.168.1.18:8000";
+const API_BASE = "http://192.168.1.17:8000";
 
 export const STAFF_REPORT_ACCESS_KEY = "staff_report_access_v1";
 export const STAFF_REPORT_ACCESS_BY_USER_KEY = "staff_report_access_by_user_v1";

@@ -14,7 +14,7 @@ import {
 } from "recharts";
 import { AreaChart, Area } from "recharts";
 
-const API_BASE = "http://192.168.1.18:8000";
+const API_BASE = "http://192.168.1.17:8000";
 
 type InvoiceStatus = 'paid' | 'pending' | 'overdue' | 'cancelled';
 

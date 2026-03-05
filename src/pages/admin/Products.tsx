@@ -12,7 +12,7 @@ import {
 
 import FormModal from "./FormModal";
 
-const API_BASE = "http://192.168.1.18:8000";
+const API_BASE = "http://192.168.1.17:8000";
 
 interface Product {
   id: string;

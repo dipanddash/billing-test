@@ -27,7 +27,7 @@ import {
   YAxis,
 } from "recharts";
 
-const BASE_URL = "http://192.168.1.18:8000";
+const BASE_URL = "http://192.168.1.17:8000";
 
 const API = {
   dashboard: `${BASE_URL}/api/reports/dashboard/`,

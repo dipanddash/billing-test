@@ -1,7 +1,7 @@
 import { type FormEvent, useEffect, useMemo, useState } from "react";
 import { Clock3, Eye, EyeOff, LogOut, UserPlus } from "lucide-react";
 
-const API_BASE = "http://192.168.1.18:8000";
+const API_BASE = "http://192.168.1.17:8000";
 
 type AttendanceSession = {
   id: number;

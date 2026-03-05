@@ -8,7 +8,7 @@ import dishLatte from "@/assets/dish-latte.jpg";
 import dishCroissant from "@/assets/dish-croissant.jpg";
 import dishChocolateCake from "@/assets/dish-chocolate-cake.jpg";
 
-const API_BASE = "http://192.168.1.18:8000";
+const API_BASE = "http://192.168.1.17:8000";
 type Period = "weekly" | "monthly";
 type JsonRecord = Record<string, unknown>;
 

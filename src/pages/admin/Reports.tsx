@@ -5,7 +5,7 @@ import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";
 import { REPORT_DEFINITIONS, type ReportDefinition } from "@/lib/reportsConfig";
 
-const API_BASE = "http://192.168.1.18:8000";
+const API_BASE = "http://192.168.1.17:8000";
 
 type ReportPayload = {
   meta?: Record<string, unknown>;

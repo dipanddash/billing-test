@@ -6,7 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
-const BASE_URL = "http://192.168.1.18:8000";
+const BASE_URL = "http://192.168.1.17:8000";
 const HOLD_CART_KEY = "staff_pos_hold_cart_v1";
 
 /* ================= TYPES ================= */

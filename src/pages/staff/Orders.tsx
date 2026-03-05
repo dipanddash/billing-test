@@ -12,7 +12,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";
 
-const BASE_URL = "http://192.168.1.18:8000";
+const BASE_URL = "http://192.168.1.17:8000";
 
 interface OrderRow {
   id: string;
